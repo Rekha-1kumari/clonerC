@@ -1628,67 +1628,6 @@ img {
   flex-shrink: 0;
 }
 
-/* Collaborators in BimaNyaya */
-.collaborators-block {
-  margin: 14px 0;
-  padding: 12px 14px;
-  background: var(--rose-mist);
-  border-radius: 14px;
-  border: 1px solid var(--rose-border);
-}
-
-.collab-heading {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 700;
-  color: var(--maroon-primary);
-  margin-bottom: 8px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.collaborator-pills {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.collab-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: #ffffff;
-  border: 1px solid var(--rose-border);
-  padding: 4px 10px;
-  border-radius: 999px;
-  font-size: 0.76rem;
-  font-weight: 600;
-  transition: var(--trans-fast);
-}
-
-.collab-pill:hover {
-  background: var(--rose-tint);
-  border-color: var(--maroon-primary);
-  transform: translateY(-1px);
-}
-
-.collab-avatar {
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-}
-
-.role-badge {
-  font-size: 0.65rem;
-  padding: 1px 6px;
-  border-radius: 4px;
-  background: var(--rose-tint);
-  color: var(--maroon-primary);
-  font-weight: 700;
-}
-
 .project-actions {
   margin-top: 16px;
   display: flex;
